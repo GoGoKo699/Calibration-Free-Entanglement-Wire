@@ -1,0 +1,24 @@
+# Calibration-Free Entanglement Wire
+
+> Herald an exact Bell pair between the endpoints of a single open Ising chain when the bond angles are unknown. The exact per-attempt yield is the weight of the balanced bond-occupation sector in each independently drifting group. One odd group makes that sector empty.
+
+The source supplies one wire per attempt, with one physical qubit at each site. The calibration groups are known and their angles vary independently over prescribed open intervals. The exact success condition fixes a Bell output after record-dependent corrections. Local operations and classical communication are allowed between separate sites, and the converse covers fully separable success maps on that partition. Each rejected attempt consumes the wire.
+
+Garrett and Feder give the common-angle stochastic readout and its achievable probability for consistently oriented controlled phases. This project proves the arbitrary-local-operation converse, treats multiple calibration groups, and compares the effect of gate orientation and joint helper access. Use the scope of each result when comparing yields. The joint-helper formula is achievable on the uniform-angle path and optimal under the independent exterior-angle promise specified in its proof. The finite-infidelity analysis gives an acceptance rule, a general bound, and a tight deterministic endpoint.
+
+## Science
+
+- [Scientific overview](science/README.md) — Model, results, and route through the proofs.
+- [Physical model](science/model.md) — Source, calibration promise, allowed operations, success, and resources.
+- [Exact local yield](science/exact-local-yield.md) — Product-Kraus determinant converse and attaining $X$ protocol.
+- [Joint helper measurement](science/joint-helper.md) — Adjacent-helper activation on odd chains and the exterior-bond count.
+- [Controlled-phase chains](science/controlled-phase.md) — Optimality for the consistently oriented chain and obstruction for uniform phases on the 11 pattern.
+- [Finite infidelity](science/finite-infidelity.md) — Acceptance window, fidelity bound, deterministic optimum, and fixed-length limit.
+- [Related work](references/RELATED_WORK.md) — Prior results and model-level comparisons.
+
+## Learning and reproduction
+
+- [Watrous bridge](learning/WATROUS_BRIDGE.md) — Separable maps, pure-state conversion, and the first two-bond example.
+- [Learning milestones](learning/MILESTONES.md) — Thirty steps from the model to the comparisons and proof checks.
+- [Verification guide](verification/README.md) — Runtime requirements, commands, and the scope of the finite checks.
+- [Numerical verifier](code/verify_wire.py) — Direct Ising state simulation, Bell overlaps, yields, and determinant identity checks.

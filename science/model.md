@@ -1,14 +1,13 @@
 # The calibration promise
 
-Alice and Bob hold sites $`0`$ and $`N`$ of an open chain. The $`N-1`$ helpers each hold one qubit at an intermediate site. The source supplies one freshly prepared chain per attempt. It starts with all sites in $`|+
-angle`$ and applies one Ising gate on each of the $`N`$ bonds. Let $`g(j)`$ label the calibration group of bond $`j`$. The supplied state is
+Alice and Bob hold sites $`0`$ and $`N`$ of an open chain. The $`N-1`$ helpers each hold one qubit at an intermediate site. The source supplies one freshly prepared chain per attempt. It starts with all sites in $`|+\rangle`$ and applies one Ising gate on each of the $`N`$ bonds. Let $`g(j)`$ label the calibration group of bond $`j`$. The supplied state is
 
 ```math
 |\psi(\boldsymbol{\gamma})\rangle =
 \left(\prod_{j=1}^{N} e^{i\gamma_{g(j)} Z_{j-1}Z_j}\right)|+\rangle^{\otimes(N+1)}.
 ```
 
-The group assignment is known. The same angle applies to all bonds in a group, and the actual angles form an unknown point in a product of prescribed nonempty open intervals in $`(0,pi/2)`$. The intervals can be arbitrarily narrow. Groups can interleave. The measurements, conditional corrections, filters, and acceptance rule may use the promise and the reported outcomes.
+The group assignment is known. The same angle applies to all bonds in a group, and the actual angles form an unknown point in a product of prescribed nonempty open intervals in $`(0,\pi/2)`$. The intervals can be arbitrarily narrow. Groups can interleave. The measurements, conditional corrections, filters, and acceptance rule may use the promise and the reported outcomes.
 
 ## Local operations and exact success
 
@@ -20,8 +19,6 @@ For the special joint-helper comparison, two specified helpers instead act as on
 
 ## Endpoints, signs, and angles
 
-We label $`|+
-angle`$ and $`|-
-angle`$ by bits $`0`$ and $`1`$ in the physical $`X`$ basis. The bit flip in this basis is the physical Pauli $`Z`$. This convention makes the outcome-dependent endpoint correction explicit.
+We label $`|+\rangle`$ and $`|-\rangle`$ by bits $`0`$ and $`1`$ in the physical $`X`$ basis. The bit flip in this basis is the physical Pauli $`Z`$. This convention makes the outcome-dependent endpoint correction explicit.
 
 The source gates above are Ising gates in the laboratory basis. Replacing each with a controlled-phase gate changes the source by angle-dependent one-qubit rotations. Their distribution across the wire depends on the orientation of those gates, as the [controlled-phase comparison](controlled-phase.md) shows. This distinction remains operational when the angle is inaccessible.
