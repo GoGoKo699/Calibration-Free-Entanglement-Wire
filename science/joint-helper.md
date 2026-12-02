@@ -10,7 +10,7 @@ The Bell measurement is a two-qubit operation during readout. All other helpers 
 
 ## Pair records across a block
 
-Let helpers $`u`$ and $`v`$ be distinct, with $`1\le u<v\le N-1`$. Set $`L=v-u`$ and $`M=N-L`$. Call bonds $`u+1,\ldots,v`$ the interior of the measured pair and call the other $`M`$ bonds exterior. The two measured helpers perform a Bell measurement in the $`X`$-label basis, using the four vectors
+Let helpers $`u`$ and $`v`$ be distinct, with $`1\le u\lt v\le N-1`$. Set $`L=v-u`$ and $`M=N-L`$. Call bonds $`u+1,\ldots,v`$ the interior of the measured pair and call the other $`M`$ bonds exterior. The two measured helpers perform a Bell measurement in the $`X`$-label basis, using the four vectors
 
 ```math
 \frac{|0,b\rangle_X+\sigma|1,1\oplus b\rangle_X}{\sqrt2},
