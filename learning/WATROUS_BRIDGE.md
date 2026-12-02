@@ -18,7 +18,7 @@ The educational anchor is **John Watrous, *The Theory of Quantum Information***,
 | Textbook object | In the wire |
 |---|---|
 | A bipartition $`\mathcal X:\mathcal Y`$ | A single-site laboratory partition for operations, and a two-endpoint split for the target state. |
-| A vectorized matrix $`\operatorname{vec}(A)`$ | Write the endpoint vector explicitly as $`\sum_{x,y} M_{xy}\lvert x_X\rangle\lvert y_X\rangle`$, with left labels indexing rows of $`M`$. The singular values are the unnormalized Schmidt coefficients. |
+| A vectorized matrix $`\mathrm{vec}(A)`$ | Write the endpoint vector explicitly as $`\sum_{x,y} M_{xy}\lvert x_X\rangle\lvert y_X\rangle`$, with left labels indexing rows of $`M`$. The singular values are the unnormalized Schmidt coefficients. |
 | A separable map $`\Xi`$ | The accepted operation on one full chain. It includes the endpoint corrections and may decrease the trace. |
 | Product Kraus operators $`A_a\otimes B_a`$ | One endpoint operator per end and one scalar bra per helper in a refined branch. The extensions from two factors to many follow by expanding the Kraus sums of the local completely positive maps. |
 

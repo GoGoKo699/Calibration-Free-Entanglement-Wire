@@ -12,7 +12,7 @@ Assume first that the calibration interval contains no zero of $`\sin\gamma\cos\
 F_k(\gamma)=\frac12+\frac{1}{2\cosh\!\big((N-2k)\log|\tan\gamma|\big)}.
 ```
 
-Let $`\Lambda=\sup_\gamma|\log|\tan\gamma||`$ over the promised interval. Accept precisely the records with $`|N-2k|\le h`$, where the threshold $`h\ge0`$ is fixed in advance. Every accepted record has fidelity at least $`\tfrac12+[2\cosh(h\Lambda)]^{-1}`$ when $`\Lambda`$ is finite. For a target $`F_0>1/2`$ and $`\Lambda>0`$, one may take $`h=\Lambda^{-1}\operatorname{arcosh}((2F_0-1)^{-1})`$, with the acceptance test applied to integer $`k`$. The probability of acceptance at each angle is
+Let $`\Lambda=\sup_\gamma|\log|\tan\gamma||`$ over the promised interval. Accept precisely the records with $`|N-2k|\le h`$, where the threshold $`h\ge0`$ is fixed in advance. Every accepted record has fidelity at least $`\tfrac12+[2\cosh(h\Lambda)]^{-1}`$ when $`\Lambda`$ is finite. For a target $`F_0>1/2`$ and $`\Lambda>0`$, one may take $`h=\Lambda^{-1}\mathrm{arcosh}((2F_0-1)^{-1})`$, with the acceptance test applied to integer $`k`$. The probability of acceptance at each angle is
 
 ```math
 q_h(\gamma)=\sum_{k:\,|N-2k|\le h}
@@ -31,7 +31,7 @@ If the singular values of $`M_\ell`$ are $`s_1,s_2`$, its unnormalized overlap w
 q(2F-1)\le 2\sum_\ell |\det M_\ell|.
 ```
 
-Let $`A_\ell,B_\ell`$ be the endpoint Kraus matrices and $`(a_{j,\ell},b_{j,\ell})`$ the helper bras in the $`X`$ basis. The edge transfer matrix is $`\operatorname{diag}(\cos\gamma,i\sin\gamma)`$. The helper transfer matrix has diagonal entries $`a_{j,\ell}`$ and off-diagonal entries $`b_{j,\ell}`$. Taking the transfer determinant gives
+Let $`A_\ell,B_\ell`$ be the endpoint Kraus matrices and $`(a_{j,\ell},b_{j,\ell})`$ the helper bras in the $`X`$ basis. The edge transfer matrix is $`\mathrm{diag}(\cos\gamma,i\sin\gamma)`$. The helper transfer matrix has diagonal entries $`a_{j,\ell}`$ and off-diagonal entries $`b_{j,\ell}`$. Taking the transfer determinant gives
 
 ```math
 |\det M_\ell|
@@ -39,7 +39,7 @@ Let $`A_\ell,B_\ell`$ be the endpoint Kraus matrices and $`(a_{j,\ell},b_{j,\ell
   |\det A_\ell|\,|\det B_\ell|\prod_{j=1}^{N-1}|a_{j,\ell}^2-b_{j,\ell}^2|.
 ```
 
-For a $`2\times2`$ matrix $`A`$, $`|\det A|\le\operatorname{Tr}(A^\dagger A)/2`$ by the arithmetic–geometric mean inequality on its squared singular values. For a helper, $`|a^2-b^2|\le |a|^2+|b|^2`$. The product of these effect traces is the trace of the global product effect. The success effects sum to at most the identity with trace $`2^{N+1}`$. Accounting for the two factors of $`1/2`$ from the endpoint inequalities yields
+For a $`2\times2`$ matrix $`A`$, $`|\det A|\le\mathrm{Tr}(A^\dagger A)/2`$ by the arithmetic–geometric mean inequality on its squared singular values. For a helper, $`|a^2-b^2|\le |a|^2+|b|^2`$. The product of these effect traces is the trace of the global product effect. The success effects sum to at most the identity with trace $`2^{N+1}`$. Accounting for the two factors of $`1/2`$ from the endpoint inequalities yields
 
 ```math
 q(2F-1)\le |\sin 2\gamma|^N.
@@ -56,8 +56,8 @@ Fix the path and the promised open interval or open set of independent phases. F
 To see this, allow the larger class of separable success maps. Their Choi matrices form a compact set because separability and the trace-nonincreasing constraints are closed in finite dimension and the trace is bounded by the input dimension. Any sequence with infidelity tending to zero has a convergent subsequence of Choi matrices. On an input state $`\rho_\gamma`$, the fidelity requirement can be expressed as
 
 ```math
-\operatorname{Tr}\big[(I-\Phi)\mathcal S_\epsilon(\rho_\gamma)\big]
-\le \epsilon\operatorname{Tr}\big[\mathcal S_\epsilon(\rho_\gamma)\big],
+\mathrm{Tr}\big[(I-\Phi)\mathcal S_\epsilon(\rho_\gamma)\big]
+\le \epsilon\mathrm{Tr}\big[\mathcal S_\epsilon(\rho_\gamma)\big],
 ```
 
 where $`\Phi`$ is the target Bell projector. Every subsequential limit thus has exact Bell output on success throughout the promise. The exact separable-operation bound applies to that limit and is attained by the local $`X`$ protocol. Convergence of the Choi matrices gives uniform convergence of the success probabilities over all input density matrices. A sequence with success probabilities bounded away above the exact yield at any choice of angles would contradict the bound on its limiting map. The exact protocol also gives a lower bound at every $`\epsilon`$, proving convergence for the original local operations as well.

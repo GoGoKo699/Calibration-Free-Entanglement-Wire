@@ -74,7 +74,7 @@ Fix one leaf and omit its label. The matrix of endpoint coefficients is
 M(\mathbf t)
 =A D_{g(1)} U_1 D_{g(2)} \cdots U_{N-1}D_{g(N)} B^{\mathsf T},
 \qquad
-D_g=\operatorname{diag}(1,t_g),
+D_g=\mathrm{diag}(1,t_g),
 ```
 
 where the auxiliary indices of the product are the successive edge bits. If $`b_j(x)=b_j|x\rangle_X`$, then $`(U_j)_{s,s'}=b_j(s\oplus s')`$. This product follows directly by summing the expansion over the internal edge bits with the two endpoint bits fixed.
@@ -105,6 +105,6 @@ This last norm is the probability of balanced independent bond bits before the i
 
 ## The common-angle predecessor
 
-Garrett and Feder gave the common-phase $`X`$ protocol and the same central-binomial success probability in Section 2.3 and equation (8) of *Cluster states from imperfect global entanglement*. Their oriented gate $`CSX_\phi=\operatorname{diag}(1,1,e^{i\phi},1)`$ on every bond is equivalent along an open path to the Ising source at $`\gamma=-\phi/4`$ up to a global phase and the boundary rotation $`e^{i\phi(Z_N-Z_0)/4}`$. For the source initialized to $`|+\rangle`$ at both ends, this rotation fixes the two accepted plus Bell states in the $`X`$ basis. Taking their $`\phi=\pi+\theta`$ gives $`|\sin(2\gamma)|=|\cos(\theta/2)|`$ in their formula. The converse above supplies optimality against arbitrary separable success operations and establishes the law for multiple independent calibration domains. [Garrett and Feder, New Journal of Physics **10**, 033009 (2008)](https://doi.org/10.1088/1367-2630/10/3/033009)
+Garrett and Feder gave the common-phase $`X`$ protocol and the same central-binomial success probability in Section 2.3 and equation (8) of *Cluster states from imperfect global entanglement*. Their oriented gate $`CSX_\phi=\mathrm{diag}(1,1,e^{i\phi},1)`$ on every bond is equivalent along an open path to the Ising source at $`\gamma=-\phi/4`$ up to a global phase and the boundary rotation $`e^{i\phi(Z_N-Z_0)/4}`$. For the source initialized to $`|+\rangle`$ at both ends, this rotation fixes the two accepted plus Bell states in the $`X`$ basis. Taking their $`\phi=\pi+\theta`$ gives $`|\sin(2\gamma)|=|\cos(\theta/2)|`$ in their formula. The converse above supplies optimality against arbitrary separable success operations and establishes the law for multiple independent calibration domains. [Garrett and Feder, New Journal of Physics **10**, 033009 (2008)](https://doi.org/10.1088/1367-2630/10/3/033009)
 
 See [one joint helper measurement](joint-helper.md) for a protocol with a different measurement resource.

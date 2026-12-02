@@ -6,7 +6,7 @@ Both comparisons use a single copy on an open path with $`N\ge 1`$ edges, one qu
 
 ## What an exact successful branch requires
 
-Write $`u=e^{i\phi}`$. In the computational basis let $`T(u)_{xy}`$ be the phase assigned by one gate to adjacent bits $`x,y`$. A product Kraus operator has a bra $`(a_j,b_j)`$ at helper $`j`$ and endpoint maps $`A,B`$. Write $`D_j=\operatorname{diag}(a_j,b_j)`$. Up to the input normalization, the endpoint coefficient matrix before its local maps is
+Write $`u=e^{i\phi}`$. In the computational basis let $`T(u)_{xy}`$ be the phase assigned by one gate to adjacent bits $`x,y`$. A product Kraus operator has a bra $`(a_j,b_j)`$ at helper $`j`$ and endpoint maps $`A,B`$. Write $`D_j=\mathrm{diag}(a_j,b_j)`$. Up to the input normalization, the endpoint coefficient matrix before its local maps is
 
 ```math
 P(u)=T(u)D_1T(u)\cdots D_{N-1}T(u),\qquad M(u)=A P(u) B^{\mathsf T}.
@@ -26,7 +26,7 @@ for a constant invertible matrix $`C`$. This requirement also follows if one mer
 
 ## Consistently oriented controlled phases
 
-Garrett and Feder use $`\mathrm{CSX}_\phi=\operatorname{diag}(1,1,u,1)`$, oriented from site $`j`$ to site $`j+1`$. This gate applies the phase on $`10`$, so
+Garrett and Feder use $`\mathrm{CSX}_\phi=\mathrm{diag}(1,1,u,1)`$, oriented from site $`j`$ to site $`j+1`$. This gate applies the phase on $`10`$, so
 
 ```math
 T_{\mathrm{oriented}}(u)=\begin{pmatrix}1&1\\u&1\end{pmatrix}.
@@ -48,7 +48,7 @@ The Ising upper bound supplies the converse. Helper $`X`$ measurements attain it
 
 ## Uniform phases on the $`11`$ pattern
 
-For $`\operatorname{diag}(1,1,1,u)`$, the transfer matrix is
+For $`\mathrm{diag}(1,1,1,u)`$, the transfer matrix is
 
 ```math
 T_{11}(u)=\begin{pmatrix}1&1\\1&u\end{pmatrix}.
