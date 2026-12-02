@@ -2,11 +2,7 @@
 
 ## The closest construction
 
-Garrett and Feder studied stochastic teleportation and cluster-state growth with a common coherent entangling error. Their oriented phased gate acts on the computational basis state with bits 10. Sections 2.2 and 2.3 describe the local # Related work
-
-## The closest construction
-
-Garrett and Feder studied stochastic teleportation and cluster-state growth with a common coherent entangling error. Their oriented phased gate acts on the computational basis state with bits 10. Sections 2.2 and 2.3 describe the local X`$ measurements, and Eq. (8) gives exactly the even-bond central-binomial probability recovered here. The endpoint angles cancel on their successful branch. The [controlled-phase proof](../science/controlled-phase.md) shows that this cancellation is forced for every exact separable success branch in the oriented model. The project adds an unrestricted local converse, independently drifting bond groups in the native Ising model, and a charged joint-helper comparison. The construction and common-phase achievable yield are due to Garrett and Feder. [Garrett and Feder, *New Journal of Physics* 10, 033009 (2008)](https://doi.org/10.1088/1367-2630/10/3/033009)
+Garrett and Feder studied stochastic teleportation and cluster-state growth with a common coherent entangling error. Their oriented phase gate acts on the computational basis state with bits 10. Sections 2.2 and 2.3 describe the local $`X`$ measurements, and Eq. (8) gives the even-bond central-binomial probability. The endpoint rotations cancel on their successful branch. The [controlled-phase proof](../science/controlled-phase.md) shows that this cancellation is forced for every exact separable success branch in the oriented model. The project adds a separable converse, independently drifting bond groups in the native Ising model, and a joint-helper comparison that charges the Bell measurement. [Garrett and Feder, *New Journal of Physics* 10, 033009 (2008)](https://doi.org/10.1088/1367-2630/10/3/033009)
 
 ## Local and collective assistance
 
