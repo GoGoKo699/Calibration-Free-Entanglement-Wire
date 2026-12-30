@@ -16,6 +16,10 @@ The $`X`$ outcomes identify two complementary bond configurations. Accept when b
 
 A single joint Bell measurement on neighboring helpers gives positive exact yield on an odd uniform chain. It changes which bond configurations remain coherent and costs a two-qubit operation across the helper sites. The [joint-helper account](science/joint-helper.md) gives its success probability and the corresponding result for more widely separated helpers.
 
+## Hidden calibration pairs
+
+If equal-angle bonds are paired secretly, a common exact protocol has positive generic yield precisely when all possible pairings together form a bipartite graph. For N bonds, about N/2 bits of matching advice suffice and are necessary to leading order. [Hidden calibration pairs](science/hidden-pairings.md)
+
 ## Read the science
 
 | Question | Account |
@@ -36,6 +40,7 @@ With Python 3 and NumPy installed, run:
 
 ```bash
 python3 code/verify_wire.py
+python3 verification/check_hidden_pairings.py
 ```
 
 The [verification guide](verification/README.md) explains which finite instances are checked and which guarantees follow from the proofs.

@@ -376,3 +376,5 @@ Use the [Watrous bridge](WATROUS_BRIDGE.md) for prerequisite reading and the two
 **Conceptual connection.** The conclusions can be compared only after fixing the preparation gates, open calibration promise, measurement partition and required output fidelity.
 
 **Canonical sources.** [Physical model](../science/model.md) · [Exact local yield](../science/exact-local-yield.md) · [Controlled-phase chains](../science/controlled-phase.md) · [Joint-helper measurements](../science/joint-helper.md) · [Finite infidelity](../science/finite-infidelity.md)
+
+**Extension of M30.** Replace known groups by a family of pairings. Use M21’s product-branch constraint to explain why complex helper amplitudes enforce the same coloring as an X readout. Contrast positive generic yield with a constant-probability guarantee. [Read the extension](../science/hidden-pairings.md)

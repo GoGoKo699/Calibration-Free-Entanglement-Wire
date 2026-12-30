@@ -23,3 +23,7 @@ Product-branch determinant: 48 direct contractions passed
 ```
 
 The finite checks exercise chains with up to nine bonds. The polynomial converse proves the optimality statement for general length and an open calibration promise. The controlled-phase and finite-infidelity results have separate analytic arguments. [Exact local proof](../science/exact-local-yield.md) · [Controlled phases](../science/controlled-phase.md) · [Finite infidelity](../science/finite-infidelity.md)
+
+## Hidden calibration pairs
+
+From the repository root run `python3 verification/check_hidden_pairings.py`. Python 3 enumerates all perfect matchings through ten bonds, checks the reference cover and its per-coloring size, and rejects all three pairings together at four bonds. [Proof](../science/hidden-pairings.md)
