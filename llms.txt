@@ -22,3 +22,6 @@ Garrett and Feder give the common-angle stochastic readout and its achievable pr
 - [Learning milestones](learning/MILESTONES.md) — Thirty steps from the model to the comparisons and proof checks.
 - [Verification guide](verification/README.md) — Runtime requirements, commands, and the scope of the finite checks.
 - [Numerical verifier](code/verify_wire.py) — Direct Ising state simulation, Bell overlaps, yields, and determinant identity checks.
+
+- [Hidden calibration pairs](science/hidden-pairings.md) — If equal-angle bonds are paired secretly, a common exact protocol has positive generic yield precisely when all possible pairings together form a bipartite graph. For N bonds, about N/2 bits of matching advice suffice and are necessary to leading order.
+- [Finite check](verification/check_hidden_pairings.py) — Python 3 enumerates all perfect matchings through ten bonds, checks the reference cover and its per-coloring size, and rejects all three pairings together at four bonds.

@@ -10,3 +10,7 @@ Start with the [model](model.md) to fix the unknown-angle promise, the split int
 At the ideal Ising angle $`\pi/4`$, a precisely calibrated chain supplies a Bell pair for every helper $`X`$ record. An uncertainty interval of any nonzero width around that same midpoint reduces exact local yield to the central-binomial coefficient divided by $`2^N`$ for even $`N`$, and to zero for odd $`N`$. The guarantee across the interval restricts which records can certify an exact output at the midpoint.
 
 Read the [related-work comparison](../references/RELATED_WORK.md) for attribution and [verification guide](../verification/README.md) for independent finite calculations.
+
+## Hidden calibration pairs
+
+If equal-angle bonds are paired secretly, a common exact protocol has positive generic yield precisely when all possible pairings together form a bipartite graph. For N bonds, about N/2 bits of matching advice suffice and are necessary to leading order. [Hidden calibration pairs](hidden-pairings.md)
